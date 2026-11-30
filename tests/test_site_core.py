@@ -277,6 +277,16 @@ class TestSiteCore(unittest.TestCase):
         self.assertIn("Secondary sources are independent academic or reference works", html)
         self.assertIn("not official publications of the Order", html)
 
+    def test_third_order_review_disclosure(self):
+        for name in ("sources.html", "contact.html"):
+            html = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn(
+                "Members of the Third Order have reviewed this site for correctness",
+                html,
+                name,
+            )
+            self.assertIn("not independent validation", html, name)
+
     def test_trisagion_guidance(self):
         html = (ROOT / "trisagion.html").read_text(encoding="utf-8")
         self.assertIn("What is the Trisagion?", html)
