@@ -118,6 +118,7 @@ class TestSiteCore(unittest.TestCase):
             "contact.html",
             "site-nav.js",
             "back-to-top.js",
+            "site-notice.js",
             "apple-touch-icon",
             'href="assets/img/favicon.svg"',
             'href="assets/img/favicon-32x32.png"',
@@ -150,6 +151,10 @@ class TestSiteCore(unittest.TestCase):
             self.assertIn("Trinitarian Order Information", html, name)
             self.assertNotIn("Trinitarian Order (O.S.S.T.)", html, name)
             self.assertIn('class="site-notice"', html, name)
+            self.assertIn('id="site-notice"', html, name)
+            self.assertIn('id="site-notice-dismiss"', html, name)
+            self.assertIn('src="assets/js/site-notice.js"', html, name)
+            self.assertNotIn("brand__badge", html, name)
             self.assertIn("Joey Stanford", html, name)
             self.assertIn("Not an official publication", html, name)
 
