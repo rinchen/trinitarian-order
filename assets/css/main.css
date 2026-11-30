@@ -118,6 +118,11 @@ body {
 
 /* Independent-site notice */
 .site-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin: 0;
   padding: 0.55rem var(--page-gutter);
   background: var(--color-surface-2);
@@ -128,8 +133,29 @@ body {
   line-height: 1.5;
   text-align: center;
 }
+.site-notice__text { max-width: 80ch; }
 .site-notice strong { color: var(--color-charity); }
 .site-notice a { color: var(--color-trinity); }
+.site-notice__dismiss {
+  flex-shrink: 0;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-trinity);
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.site-notice__dismiss[hidden] { display: none; }
+.site-notice__dismiss:hover { border-color: var(--color-trinity); }
+.site-notice__dismiss:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.site-notice[hidden],
+.site-notice-dismissed .site-notice { display: none; }
 
 /* Header */
 body > header {
@@ -170,19 +196,7 @@ body > header a {
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.brand__badge {
-  flex-shrink: 0;
-  padding: 0.1rem 0.4rem;
-  border: 1px solid var(--color-charity);
-  border-radius: 999px;
-  color: var(--color-charity);
-  font-family: var(--font-ui);
-  font-size: 0.58rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
+
 
 nav.site-nav {
   display: flex;
