@@ -1,9 +1,12 @@
-# Trinitarian Order (O.S.S.T.) website
+# Trinitarian Order Information
 
-A static informational website about the **Order of the Most Holy Trinity and of
-the Captives (O.S.S.T.)**, hosted on GitHub Pages and built by GitHub Actions.
+An independent informational website about the **Order of the Most Holy Trinity
+and of the Captives (O.S.S.T.)**, hosted on GitHub Pages and built by GitHub
+Actions.
 
-This site is **not** an official publication of the Order.
+Trinitarian Order Information is a personal project by Joey Stanford, a member of
+the Third Order. It is **not** an official publication of the Order and is not
+endorsed by the Curia or the U.S. Province.
 
 ## Pages
 
@@ -32,8 +35,26 @@ This site is **not** an official publication of the Order.
   vocations, plus how to correct this independent site.
 - **Sources** (`sources.html`): editorial policy, official sources, secondary
   works, image credits, and corrections.
+- **About this site** (`about-site.html`): who runs the site, its editorial
+  scope, review status, data practices, AI disclosure, corrections, license,
+  and continuity.
 
 `404.html`, `sitemap.xml`, and `robots.txt` are also staged.
+
+## Maintainer and governance
+
+- Maintainer: Joey Stanford, in a personal capacity, a member of the Third Order.
+- Contact and corrections: GitHub issues only. A GitHub account is required.
+- No successor maintainer is designated.
+- Governance: `GOVERNANCE.md`.
+- Security: `SECURITY.md`.
+- Continuity: `CONTINUITY.md`.
+- Accessibility: `ACCESSIBILITY.md`.
+- Deployment and handover: `docs/DEPLOY.md`.
+- Review record: `docs/peer-review.md`.
+- Citation audit: `docs/citation-audit.md`.
+- CDCF status: uses the Catholic Digital Commons Foundation (CDCF) criteria as an
+  internal standard; not independently validated; not CDCF-vetted.
 
 ## Tech
 
@@ -45,9 +66,15 @@ Layout:
 
 ```
 *.html                  pages (relative links work with file:// and Pages)
+about-site.html         site identity, review status, and governance summary
 404.html                not-found page (noindex)
 sitemap.xml             canonical production URLs
 robots.txt              crawl policy and sitemap
+GOVERNANCE.md           authority, review triggers, corrections, and appeals
+SECURITY.md             vulnerability reporting and response targets
+CONTINUITY.md           no-successor statement and archive procedure
+ACCESSIBILITY.md        WCAG target and known limitations
+docs/                   deployment, review record, and citation audit
 assets/css/main.css     shared styles, print styles, self-hosted @font-face
 assets/js/              site-nav, back-to-top, copy-trisagion,
                         feast-today, print-page
@@ -75,7 +102,7 @@ python3 -m http.server 8000
 
 ### Verify
 
-1. All 10 pages and `404.html` load with no 404s (favicon SVG and PNG, CSS, JS,
+1. All 11 pages and `404.html` load with no 404s (favicon SVG and PNG, CSS, JS,
    self-hosted fonts, photos, SVGs, ICS).
 2. Nav links work from every page; the active page is marked `aria-current`.
    At about 960px and below use the **Menu** toggle. Escape or an outside click

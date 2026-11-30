@@ -1,7 +1,12 @@
 # Contributing
 
-Thanks for helping with this informational site about the Trinitarian Order
-(O.S.S.T.). It is **not** an official publication of the Order.
+Thanks for helping with Trinitarian Order Information, an independent site about
+the Order of the Most Holy Trinity and of the Captives (O.S.S.T.). It is **not**
+an official publication of the Order.
+
+Before contributing, read `GOVERNANCE.md` and `SECURITY.md`. Corrections and
+appeals go through GitHub issues. Do not include personal information about
+yourself or others in a public issue.
 
 ## Rules of thumb
 
@@ -31,7 +36,7 @@ Thanks for helping with this informational site about the Trinitarian Order
    to the row so the today marker can find it, and update
    `assets/feast-days.ics`. Keep About patrons consistent.
 6. **Chrome drift:** header, nav, footer, CSP, and metadata are duplicated across
-   the ten HTML pages plus `404.html`. Keep the CSP identical; mirror nav,
+   the eleven HTML pages plus `404.html`. Keep the CSP identical; mirror nav,
    footer links, script tags, and canonical metadata.
 7. **Sources:** official Order and Holy See sources are normative. Independent
    academic or reference works must be marked **Secondary** and must not be
@@ -42,6 +47,11 @@ Thanks for helping with this informational site about the Trinitarian Order
    the path filter in `.github/workflows/pages.yml`.
 10. **No em dashes** in site copy, HTML, CSS, or JS. The unit tests enforce
     this. Use commas, colons, parentheses, or a new sentence.
+11. **Governance:** read `GOVERNANCE.md` before changing the editorial process.
+    Corrections and appeals go through GitHub issues, not private messages.
+12. **AI assistance:** verify any AI-assisted text against the cited source. AI
+    output is not a source. The site discloses AI assistance on
+    `about-site.html`.
 
 ## Preview locally
 

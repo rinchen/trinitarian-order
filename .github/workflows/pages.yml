@@ -15,6 +15,7 @@ on:
       - 'join.html'
       - 'contact.html'
       - 'sources.html'
+      - 'about-site.html'
       - '404.html'
       - 'sitemap.xml'
       - 'robots.txt'
