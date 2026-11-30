@@ -1,6 +1,6 @@
 # Agent notes - trinitarian-order
 
-Static 10-page site (HTML/CSS/vanilla JS) plus `404.html` -> GitHub Pages.
+Static 11-page site (HTML/CSS/vanilla JS) plus `404.html` -> GitHub Pages.
 
 - Relative links for pages/assets (works with `file://` and Pages/previews).
 - Asset rule: every local `src`/`href` must resolve; see `assets/img/SOURCES.md`.

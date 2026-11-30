@@ -1,0 +1,37 @@
+name: Correction
+description: Report an inaccurate or unclear statement.
+title: "[Correction]: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page URL or file
+      placeholder: https://rinchen.github.io/trinitarian-order/...
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Text to correct
+      description: Quote the sentence or paragraph.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction and source
+      description: What should it say, and what source supports it?
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact (optional)
+      description: Do not include personal information about minors.
+  - type: checkboxes
+    id: public-record
+    attributes:
+      label: Public record
+      options:
+        - label: I understand that this issue is public.
+          required: true

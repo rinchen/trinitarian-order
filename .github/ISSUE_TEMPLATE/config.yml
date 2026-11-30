@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security policy
+    url: https://github.com/rinchen/trinitarian-order/blob/main/SECURITY.md
+    about: Read the security policy before reporting a vulnerability.
+  - name: Editorial policy
+    url: https://rinchen.github.io/trinitarian-order/sources.html
+    about: Read the editorial policy before submitting a correction.

@@ -1,0 +1,30 @@
+name: Accessibility barrier
+description: Report a barrier on the site.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page URL or file
+      placeholder: https://rinchen.github.io/trinitarian-order/...
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What is the barrier?
+      description: Describe what you could not see, hear, read, or operate.
+    validations:
+      required: true
+  - type: input
+    id: assistive-tech
+    attributes:
+      label: Assistive technology or browser
+      description: For example, VoiceOver with Safari, or 200 percent zoom in Firefox.
+  - type: checkboxes
+    id: public-record
+    attributes:
+      label: Public record
+      options:
+        - label: I understand that this issue is public.
+          required: true

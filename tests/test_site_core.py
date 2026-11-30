@@ -24,6 +24,7 @@ PAGES = [
     "join.html",
     "contact.html",
     "sources.html",
+    "about-site.html",
 ]
 NAV_PAGES = PAGES[:8]
 EXTRA_PAGES = ["404.html"]
@@ -142,6 +143,41 @@ class TestSiteCore(unittest.TestCase):
                 self.assertIn(token, csp, f"{name} CSP missing {token!r}")
             self.assertNotIn("data:", csp, f"{name} CSP still allows data: images")
         self.assertEqual(len(set(csps)), 1, "CSP must be identical on all pages")
+
+    def test_site_identity_and_notice(self):
+        for name in ALL_HTML:
+            html = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("Trinitarian Order Information", html, name)
+            self.assertNotIn("Trinitarian Order (O.S.S.T.)", html, name)
+            self.assertIn('class="site-notice"', html, name)
+            self.assertIn("Joey Stanford", html, name)
+            self.assertIn("Not an official publication", html, name)
+
+    def test_about_site_identity(self):
+        html = (ROOT / "about-site.html").read_text(encoding="utf-8")
+        for phrase in (
+            "Joey Stanford",
+            "Third Order",
+            "not a CDCF project",
+            "Criterion 4, independent validation, is unmet",
+            "Members of the Third Order have reviewed this site for correctness",
+            "No successor maintainer is designated",
+        ):
+            self.assertIn(phrase, html)
+
+    def test_governance_documents_exist(self):
+        for rel in (
+            "GOVERNANCE.md",
+            "SECURITY.md",
+            "CONTINUITY.md",
+            "ACCESSIBILITY.md",
+            "CHANGELOG.md",
+            "docs/DEPLOY.md",
+            "docs/peer-review.md",
+            "docs/citation-audit.md",
+            ".github/CODEOWNERS",
+        ):
+            self.assertTrue((ROOT / rel).is_file(), rel)
 
     def test_favicon_files(self):
         self.assertTrue((ROOT / "assets/img/favicon.svg").is_file())
@@ -276,6 +312,16 @@ class TestSiteCore(unittest.TestCase):
         self.assertIn("source-tag--secondary", html)
         self.assertIn("Secondary sources are independent academic or reference works", html)
         self.assertIn("not official publications of the Order", html)
+
+    def test_third_order_review_disclosure(self):
+        for name in ("sources.html", "contact.html", "about-site.html"):
+            html = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn(
+                "Members of the Third Order have reviewed this site for correctness",
+                html,
+                name,
+            )
+            self.assertIn("not independent validation", html, name)
 
     def test_trisagion_guidance(self):
         html = (ROOT / "trisagion.html").read_text(encoding="utf-8")
