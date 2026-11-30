@@ -116,6 +116,21 @@ body {
   border: 0;
 }
 
+/* Independent-site notice */
+.site-notice {
+  margin: 0;
+  padding: 0.55rem var(--page-gutter);
+  background: var(--color-surface-2);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.site-notice strong { color: var(--color-charity); }
+.site-notice a { color: var(--color-trinity); }
+
 /* Header */
 body > header {
   background: var(--color-surface);
@@ -153,6 +168,19 @@ body > header a {
 .brand span {
   overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.brand__badge {
+  flex-shrink: 0;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid var(--color-charity);
+  border-radius: 999px;
+  color: var(--color-charity);
+  font-family: var(--font-ui);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
@@ -1135,6 +1163,7 @@ section + section { margin-top: 1.75rem; }
   .back-to-top,
   .nav-toggle,
   .skip-link,
+  .site-notice,
   .prayer-actions,
   .prayer-actions button,
   .calendar-actions,
