@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Removed the dismissible top notice. The full independence statement remains in the footer.
+
 ## 2026-11-30
 
 - Renamed the site to Trinitarian Order Information.
