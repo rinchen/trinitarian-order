@@ -76,8 +76,8 @@ CONTINUITY.md           no-successor statement and archive procedure
 ACCESSIBILITY.md        WCAG target and known limitations
 docs/                   deployment, review record, and citation audit
 assets/css/main.css     shared styles, print styles, self-hosted @font-face
-assets/js/              site-nav, back-to-top, copy-trisagion,
-                        feast-today, print-page
+assets/js/              site-nav, back-to-top, site-notice,
+                        copy-trisagion, feast-today, print-page
 assets/img/             SVGs and licensed rasters (see assets/img/SOURCES.md)
 assets/fonts/           self-hosted WOFF2 files and OFL license texts
 assets/feast-days.ics   downloadable proper calendar
