@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Removed the dismissible top notice. The full independence statement remains in the footer.
+- Updated lint dependencies: ESLint 10.16.0, globals 17.15.0, and refreshed npm transitive packages. Synced the local environment to ruff 0.17.6.
 
 ## 2026-11-30
 
