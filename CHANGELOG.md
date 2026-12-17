@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added the Prayers page with prayers from the *Manual of the Order of the Most Holy Trinity and of the Captives*: morning prayer, Short Trisagion, Angelic Trisagion (Chaplet), Short Litany, Benedicta, Prayer for Persecuted Christians, prayer invoking Sts. John and Felix, short aspirations in Latin and English, Ave Filia, and the Litany of the Most Holy Trinity, with citations.
+- Added the Prayers page with prayers from the *Manual of the Order of the Most Holy Trinity and of the Captives*: morning prayer, Short Litany, Benedicta, Prayer for Persecuted Christians, prayer invoking Sts. John and Felix, short aspirations in Latin and English, Ave Filia, and the Litany of the Most Holy Trinity, with citations.
 - Updated lint dependencies: ESLint 10.17.0 and ruff 0.17.7.
 - Removed the dismissible top notice. The full independence statement remains in the footer.
 - Updated lint dependencies: ESLint 10.16.0, globals 17.15.0, and refreshed npm transitive packages. Synced the local environment to ruff 0.17.6.

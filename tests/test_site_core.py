@@ -440,8 +440,6 @@ class TestPrayers(unittest.TestCase):
         html = (ROOT / "prayers.html").read_text(encoding="utf-8")
         for phrase in (
             "Prayer in the Morning",
-            "Short Trisagion",
-            "Angelic Trisagion (Chaplet)",
             "Short Litany",
             "Benedicta",
             "Prayer for Persecuted Christians",
@@ -458,10 +456,13 @@ class TestPrayers(unittest.TestCase):
             "Gloria tibi Trinitas et captivis libertas.",
             "Sacrarium Sanctissimae Trinitatis.",
             "Holy Trinity, grant our petition.",
+            'href="trisagion.html#trisagion-en-short"',
         ):
             self.assertIn(phrase, html, phrase)
         self.assertIn('lang="la"', html)
         self.assertNotIn("Santissimae", html)
+        self.assertNotIn('id="short-trisagion"', html)
+        self.assertNotIn('id="angelic-trisagion"', html)
 
     def test_aspiration_count(self):
         html = (ROOT / "prayers.html").read_text(encoding="utf-8")

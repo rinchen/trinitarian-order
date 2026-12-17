@@ -30,10 +30,9 @@ endorsed by the Curia or the U.S. Province.
   the English short form, the modern USA longer form, and the Italian *Forma
   normale* and *Forma Solenne*.
 - **Prayers** (`prayers.html`): prayers from the *Manual of the Order of the Most
-  Holy Trinity and of the Captives*: morning prayer, Short Trisagion, Angelic
-  Trisagion (Chaplet), Short Litany, Benedicta, prayers for persecuted
-  Christians and Sts. John and Felix, short aspirations (Latin and English),
-  Ave Filia, and the Litany of the Most Holy Trinity.
+  Holy Trinity and of the Captives*: morning prayer, Short Litany, Benedicta,
+  prayers for persecuted Christians and Sts. John and Felix, short aspirations
+  (Latin and English), Ave Filia, and the Litany of the Most Holy Trinity.
 - **Join** (`join.html`): priesthood and brotherhood, contemplative nuns, sister
   congregations, the lay Third Order, formation, and questions.
 - **Contact** (`contact.html`): Curia, U.S. Province, Third Order, and women's
