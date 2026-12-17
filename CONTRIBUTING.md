@@ -36,7 +36,7 @@ yourself or others in a public issue.
    to the row so the today marker can find it, and update
    `assets/feast-days.ics`. Keep About patrons consistent.
 6. **Chrome drift:** header, nav, footer, CSP, and metadata are duplicated across
-   the eleven HTML pages plus `404.html`. Keep the CSP identical; mirror nav,
+   the twelve HTML pages plus `404.html`. Keep the CSP identical; mirror nav,
    footer links, script tags, and canonical metadata.
 7. **Sources:** official Order and Holy See sources are normative. Independent
    academic or reference works must be marked **Secondary** and must not be
