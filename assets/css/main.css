@@ -601,6 +601,14 @@ section + section { margin-top: 1.75rem; }
   margin: 0.9rem 0 1.1rem;
 }
 .prayer .stanza .line { display: block; margin: 0.1rem 0; }
+.prayer ol.aspirations {
+  margin: 0;
+  padding-left: 1.4rem;
+}
+.prayer ol.aspirations li {
+  margin: 0.35rem 0;
+  line-height: 1.7;
+}
 .prayer-actions {
   margin-top: 0.75rem;
   display: flex;
