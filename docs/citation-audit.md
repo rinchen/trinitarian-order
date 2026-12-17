@@ -27,6 +27,8 @@ For each source:
 | https://www.trinitari.org/storia/ | history.html | pending | pending | | |
 | https://www.trinitari.org/calendario-liturgico-feste/ | feast-days.html | pending | pending | | |
 | https://www.trinitari.org/devozioni/ | trisagion.html | pending | pending | | |
+| Manual of the Order of the Most Holy Trinity and of the Captives (English prayer excerpt, 2024) | prayers.html | pending | pending | | |
+| Rituale Romanum, De Exorcismis et Supplicationibus Quibusdam | prayers.html | pending | pending | | |
 | https://trinitarians.org/ | Multiple | pending | pending | | |
 | https://www.thirdordertrinitarians.org/ | join.html, contact.html | pending | pending | | |
 | https://www.vatican.va/archive/ENG1104/_INDEX.HTM | sources.html | pending | pending | | |

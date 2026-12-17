@@ -21,12 +21,13 @@ PAGES = [
     "saints.html",
     "feast-days.html",
     "trisagion.html",
+    "prayers.html",
     "join.html",
     "contact.html",
     "sources.html",
     "about-site.html",
 ]
-NAV_PAGES = PAGES[:8]
+NAV_PAGES = PAGES[:9]
 EXTRA_PAGES = ["404.html"]
 ALL_HTML = PAGES + EXTRA_PAGES
 NAV_HREFS = [
@@ -37,6 +38,7 @@ NAV_HREFS = [
     "saints.html",
     "feast-days.html",
     "trisagion.html",
+    "prayers.html",
     "join.html",
     "https://github.com/rinchen/trinitarian-order",
 ]
@@ -431,6 +433,43 @@ class TestTrisagion(unittest.TestCase):
         self.assertIn("Forma Solenne (Curia)", html)
         self.assertIn("governa", html)
         self.assertNotIn("crea e governo", html)
+
+
+class TestPrayers(unittest.TestCase):
+    def test_prayers_page_sections_and_sources(self):
+        html = (ROOT / "prayers.html").read_text(encoding="utf-8")
+        for phrase in (
+            "Prayer in the Morning",
+            "Short Litany",
+            "Benedicta",
+            "Prayer for Persecuted Christians",
+            "Prayer Invoking Sts. John and Felix",
+            "Short Prayers: Invocations to the Most Holy Trinity",
+            "Ave Filia",
+            "Litany of the Most Holy Trinity",
+            "Manual of the Order of the Most Holy Trinity and of the Captives",
+            "The Trinitarian Way",
+            "Rituale Romanum",
+            "De Exorcismis et Supplicationibus Quibusdam",
+            "p. 126",
+            "Benedicta sit sancta Trinitas.",
+            "Gloria tibi Trinitas et captivis libertas.",
+            "Sacrarium Sanctissimae Trinitatis.",
+            "Holy Trinity, grant our petition.",
+            'href="trisagion.html#trisagion-en-short"',
+        ):
+            self.assertIn(phrase, html, phrase)
+        self.assertIn('lang="la"', html)
+        self.assertNotIn("Santissimae", html)
+        self.assertNotIn('id="short-trisagion"', html)
+        self.assertNotIn('id="angelic-trisagion"', html)
+
+    def test_aspiration_count(self):
+        html = (ROOT / "prayers.html").read_text(encoding="utf-8")
+        start = html.index('data-lang="Latin: Invocationes')
+        end = html.index("</ol>", start)
+        latin = html[start:end]
+        self.assertEqual(latin.count('<li class="line">'), 13)
 
 
 class TestPreviewRewrite(unittest.TestCase):

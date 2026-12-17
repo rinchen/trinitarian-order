@@ -29,6 +29,10 @@ endorsed by the Curia or the U.S. Province.
 - **Trisagion** (`trisagion.html`): what the prayer is, how Trinitarians pray it,
   the English short form, the modern USA longer form, and the Italian *Forma
   normale* and *Forma Solenne*.
+- **Prayers** (`prayers.html`): prayers from the *Manual of the Order of the Most
+  Holy Trinity and of the Captives*: morning prayer, Short Litany, Benedicta,
+  prayers for persecuted Christians and Sts. John and Felix, short aspirations
+  (Latin and English), Ave Filia, and the Litany of the Most Holy Trinity.
 - **Join** (`join.html`): priesthood and brotherhood, contemplative nuns, sister
   congregations, the lay Third Order, formation, and questions.
 - **Contact** (`contact.html`): Curia, U.S. Province, Third Order, and women's
@@ -67,6 +71,7 @@ Layout:
 ```
 *.html                  pages (relative links work with file:// and Pages)
 about-site.html         site identity, review status, and governance summary
+prayers.html            prayers from the Manual of the Order
 404.html                not-found page (noindex)
 sitemap.xml             canonical production URLs
 robots.txt              crawl policy and sitemap
@@ -102,7 +107,7 @@ python3 -m http.server 8000
 
 ### Verify
 
-1. All 11 pages and `404.html` load with no 404s (favicon SVG and PNG, CSS, JS,
+1. All 12 pages and `404.html` load with no 404s (favicon SVG and PNG, CSS, JS,
    self-hosted fonts, photos, SVGs, ICS).
 2. Nav links work from every page; the active page is marked `aria-current`.
    At about 960px and below use the **Menu** toggle. Escape or an outside click
@@ -110,9 +115,11 @@ python3 -m http.server 8000
 3. Trisagion: four separate forms (EN short, EN modern USA long, IT short, IT
    solemn); readable verse layout; per-form Copy buttons; Italian blocks use
    `lang="it"`; print button works.
-4. Feast Days: today's row is highlighted by `feast-today.js`; the ICS file
+4. Prayers: sections from the Manual, Latin and English short aspirations, source
+   citations, and print button work.
+5. Feast Days: today's row is highlighted by `feast-today.js`; the ICS file
    downloads.
-5. Run checks: `python3 scripts/check_trisagion.py` and
+6. Run checks: `python3 scripts/check_trisagion.py` and
    `python3 -m unittest discover -s tests -v`.
 
 ### Tests and CI
@@ -192,7 +199,8 @@ Site code (templates, scripts, and other authored software) is licensed under
 the MIT License. See `LICENSE`.
 
 The textual and devotional content on this site (historical facts, the
-liturgical calendar, and the Trinitarian Trisagion) is the property of the Order
+liturgical calendar, the Trinitarian Trisagion, and the prayers from the
+Manual of the Order) is the property of the Order
 of the Most Holy Trinity and of the Captives (O.S.S.T.) and is reproduced here
 for informational purposes with attribution. It is not licensed under MIT and
 remains under the Order's ownership. This site is informational and is not an
